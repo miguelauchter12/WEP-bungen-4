@@ -1,0 +1,39 @@
+#exerciseHead,
+#exerciseFooter {
+    background-color: #800599;
+    color: white;
+    border-radius: 10px;
+    padding: 3px;
+    margin: 5px;
+    text-align: center;
+}
+
+.exercisePart {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #800599;
+}
+
+h2 {
+    color: #800599;
+}
+
+.code {
+    background-color: #dcb1ff;
+    border: 1px solid #800599;
+    border-radius: 3px;
+    font-family: monospace;
+    font-size: 12px;
+    padding: 13px;
+}
+
+body {
+    font-family: arial, sans-serif;
+    background-color: #eddbfd;
+}
+
+#exerciseFooter {
+    font-size: 8px;
+}
